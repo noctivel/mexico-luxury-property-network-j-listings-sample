@@ -1,0 +1,21 @@
+state_code,state,property_type,listings
+03,Baja California Sur,Departamento,2
+09,Ciudad de México,Departamento,2
+09,Ciudad de México,Casa,1
+11,Guanajuato,Casa,1
+11,Guanajuato,Terreno,1
+12,Guerrero,Casa,5
+12,Guerrero,Departamento,1
+12,Guerrero,Terreno,1
+15,Estado de México,Casa,1
+20,Oaxaca,Departamento,4
+20,Oaxaca,Casa,3
+20,Oaxaca,Hotel,1
+23,Quintana Roo,Departamento,69
+23,Quintana Roo,Casa,57
+23,Quintana Roo,Hotel,15
+23,Quintana Roo,Terreno,6
+23,Quintana Roo,Otro,3
+31,Yucatán,Departamento,10
+31,Yucatán,Casa,6
+31,Yucatán,Hotel,1

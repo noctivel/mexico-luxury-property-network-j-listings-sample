@@ -1,0 +1,24 @@
+column,data_type,description,non_null_pct_full_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+operation_type,string,"Operation as the source states it: Venta (sale), Renta (rent) or 'Venta y renta'.",100
+listing_status,string,"Status the source gave the record when it was collected, written in English. Values in the full file: 'sale_pending', 3 rows; 'sold', 2 rows.",2.63
+property_type,string,"Property type in a short common vocabulary (Casa, Casa en condominio, Departamento, Terreno, Local comercial, Oficina, Bodega / Nave industrial, Edificio, Rancho / Finca, Hotel, Consultorio, Desarrollo, Plaza / Centro comercial, Otro).",100
+property_type_source,string,Property type label exactly as the source publishes it.,100
+price_amount,float,Asking price (not a closing price) in price_currency. A value with 10 or more integer digits is not credible and is left empty (none in the full file).,99.47
+price_currency,string,"USD, as the pages display it.",99.47
+location_state,string,"State assigned by Noctivel from the city name the source gives, because the source labels every listing 'Yucatan'. Table used: Quintana Roo: Tulum, Playa del Carmen, Cancún, Puerto Aventuras, Puerto Morelos, Akumal, Bacalar, Isla Mujeres; Yucatán: Mérida, Chicxulub, Progreso, Chuburná; Oaxaca: Huatulco; Guerrero: Acapulco; Ciudad de México: Mexico City; Guanajuato: San Miguel de Allende; Baja California Sur: East Cape, San José del Cabo; Estado de México: Loma de Rodríguez. Empty for a city outside the table.",100
+location_municipality,string,"Municipality (or Mexico City borough), name as in CONAPO's list of municipalities (2020 marginalization index).",87.37
+location_municipality_code,string,"Five-digit official (INEGI) municipality code, as in CONAPO's list of municipalities (2020 marginalization index).",87.37
+location_municipality_method,string,"How the municipality was assigned: 'source_city_name' (the source gives no municipality: it is assigned only where the city name the source gives is that of a single official municipality of that state, in full or in its short or long form, or is a locality in the alias table in the README of the full dataset; not checked against the coordinates). Names are compared ignoring accents, case and punctuation. In 7 rows of the full file the match is a short or long form of the official name ('Naucalpan' for 'Naucalpan de Juárez', or the name without 'La' or 'El'), accepted only when a single municipality of the state fits; in 74 rows it comes from the alias table, whose entries apply only within their own state.",87.37
+location_city,string,City or locality as the source names it (not a municipality). Values shaped like a street or house number were emptied.,100
+latitude,float,Latitude as the source publishes it (not verified against the address).,98.95
+longitude,float,Longitude as the source publishes it (not verified against the address).,98.95
+bedrooms,integer,Bedrooms as published. 0 or blank in the source is delivered empty.,92.63
+bathrooms,float,Full bathrooms as published. 0 or blank in the source is delivered empty.,89.47
+area_built_m2,float,"Area published in square feet, converted to square metres (all types except land). A value with 10 or more integer digits is not credible and is left empty (none in the full file).",90
+area_land_m2,float,"Area of land listings, published in square feet and converted to square metres. A value with 10 or more integer digits is not credible and is left empty (none in the full file).",4.21
+updated_date,date,Date the page shows as its last update.,100
+collected_at,datetime,"When Noctivel's software saved the listing (local time, Mexico).",100
+flag_no_price,integer,1 when there is no price.,100
+flag_price_removed,integer,1 when the source's price field held a value of 10 or more digits; it was removed because it is not a credible price and may be a phone number. It is 0 on every row of the full file.,100
+flag_no_coordinates,integer,1 when there are no coordinates.,100

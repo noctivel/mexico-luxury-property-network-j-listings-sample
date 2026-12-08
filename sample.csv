@@ -1,0 +1,19 @@
+id,operation_type,listing_status,property_type,property_type_source,price_amount,price_currency,location_state,location_municipality,location_municipality_code,location_municipality_method,location_city,latitude,longitude,bedrooms,bathrooms,area_built_m2,area_land_m2,updated_date,collected_at,flag_no_price,flag_price_removed,flag_no_coordinates
+NV-3cccba938b7b1ef3,Venta,,Departamento,Penthouse,1628000,USD,Baja California Sur,Los Cabos,03008,source_city_name,San Jose Del Cabo,22.9953517,-109.7373735,3,5,350.24,,2025-03-27,2026-02-18 18:27:56,0,0,0
+NV-a0212a8498f95a92,Venta,,Departamento,Condo,1061191,USD,Ciudad de México,,,,Mexico City,19.4315475,-99.283751,3,3,332.87,,2025-08-25,2026-02-18 18:28:06,0,0,0
+NV-dfb96a397e3f1524,Venta,,Casa,House,2449000,USD,Guanajuato,San Miguel de Allende,11003,source_city_name,San Miguel De Allende,20.911931,-100.7437002,3,5,502.97,,2025-04-28,2026-02-18 18:27:57,0,0,0
+NV-5374e3dabad74671,Venta,,Casa,House,2168471,USD,Guerrero,Acapulco de Juárez,12001,source_city_name,Acapulco,16.8207989,-99.8691201,4,5,999.63,,2025-10-29,2026-02-18 18:28:14,0,0,0
+NV-9324d65e8ffdc531,Venta,,Casa,House,4330000,USD,Estado de México,,,,Loma De Rodriguez,19.1804802,-100.0753868,11,9,4373.93,,2025-10-14,2026-02-18 18:28:10,0,0,0
+NV-966c3b6acd7e959a,Venta,,Casa,House,2950000,USD,Oaxaca,,,,Huatulco,15.7616532,-96.1001745,4,5,465.35,,2025-07-24,2026-02-18 18:28:03,0,0,0
+NV-f0528022e60868f9,Venta,,Departamento,Penthouse,795000,USD,Oaxaca,,,,Huatulco,15.7623737,-96.1000181,2,5,226.40,,2025-10-06,2026-02-18 18:28:06,0,0,0
+NV-dc038528cecdc041,Venta,,Departamento,Condo,745000,USD,Quintana Roo,Solidaridad,23008,source_city_name,Playa Del Carmen,20.6360119,-87.0610169,2,2,138.05,,2026-01-13,2026-02-18 18:31:06,0,0,0
+NV-90f6f9eb3a6170a3,Venta,,Casa,House,2400000,USD,Quintana Roo,Benito Juárez,23005,source_city_name,Cancun,21.0595065,-86.8600035,4,5,699.93,,2025-09-05,2026-02-18 18:28:06,0,0,0
+NV-ba5130526730abf1,Venta,,Hotel,Hotel,7200000,USD,Quintana Roo,Tulum,23009,source_city_name,Tulum,20.1998429,-87.454399,,,,,2025-03-29,2026-02-18 18:27:56,0,0,0
+NV-28e67f46679e28a9,Venta,,Casa,House,1999000,USD,Quintana Roo,Solidaridad,23008,source_city_name,Puerto Aventuras,20.5055963,-87.222594,4,5,849.68,,2026-02-09,2026-02-18 18:31:15,0,0,0
+NV-d0a742886cc0296f,Venta,,Departamento,Condo,695000,USD,Quintana Roo,Solidaridad,23008,source_city_name,Playa Del Carmen,20.6339705,-87.0669464,4,3,362.32,,2025-12-10,2026-02-18 18:30:59,0,0,0
+NV-0b16d720945938e6,Venta,,Casa,House,3500000,USD,Quintana Roo,Tulum,23009,source_city_name,Tulum,20.1755061,-87.4597168,9,9,1099.96,,2025-10-21,2026-02-18 18:28:14,0,0,0
+NV-980da4fae5ebb867,Venta,,Hotel,Hotel,4000000,USD,Quintana Roo,,,,Akumal,20.4335427,-87.3200295,7,7,1399.94,,2025-12-11,2026-02-18 18:31:00,0,0,0
+NV-2c0c3acf6efc3929,Venta,,Casa,House,1600000,USD,Quintana Roo,Solidaridad,23008,source_city_name,Playa Del Carmen,20.6137946,-87.0839546,4,5,421.59,,2025-11-12,2026-02-18 18:30:58,0,0,0
+NV-fda988643a0b4e47,Venta,,Departamento,Condo,678109,USD,Yucatán,,,,Chicxulub,21.2966451,-89.6009739,4,4,228.45,,2026-01-15,2026-02-18 18:31:12,0,0,0
+NV-dddd63a60ff35ea7,Venta,,Casa,House,766598,USD,Yucatán,Mérida,31050,source_city_name,Merida,20.9694978,-89.6171669,3,5,249.91,,2025-06-16,2026-02-18 18:27:59,0,0,0
+NV-00f701fcb2b2d608,Venta,,Casa,House,1334400,USD,Yucatán,Mérida,31050,source_city_name,Merida,21.0205612,-89.5867601,4,5,924.38,,2026-01-14,2026-02-18 18:31:12,0,0,0
